@@ -1,0 +1,66 @@
+.patient-detail {
+  padding: 2rem;
+}
+
+.patient-detail-header {
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #dee2e6;
+  padding-bottom: 1rem;
+}
+
+.patient-detail-header h2 {
+  margin: 0 0 1rem 0;
+  color: #212529;
+}
+
+.patient-detail-meta {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.badge {
+  background-color: #007bff;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.9rem;
+}
+
+.patient-detail-section {
+  margin-bottom: 2rem;
+}
+
+.patient-detail-section h3 {
+  margin: 0 0 1rem 0;
+  color: #495057;
+  font-size: 1.2rem;
+}
+
+.medical-history {
+  line-height: 1.6;
+  color: #212529;
+  background-color: #f8f9fa;
+  padding: 1rem;
+  border-radius: 0.25rem;
+  border-left: 4px solid #007bff;
+}
+
+.patient-detail-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: #6c757d;
+  font-size: 1.1rem;
+}
+
+.patient-detail-loading,
+.patient-detail-error {
+  padding: 2rem;
+  text-align: center;
+}
+
+.patient-detail-error {
+  color: #dc3545;
+}
+

@@ -1,0 +1,61 @@
+.patient-list {
+  height: 100%;
+  overflow-y: auto;
+}
+
+.patient-list h2 {
+  padding: 1rem;
+  margin: 0;
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.patient-list-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.patient-item {
+  padding: 1rem;
+  border-bottom: 1px solid #dee2e6;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.patient-item:hover {
+  background-color: #f8f9fa;
+}
+
+.patient-item.selected {
+  background-color: #007bff;
+  color: white;
+}
+
+.patient-name {
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+
+.patient-info {
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.patient-item.selected .patient-info {
+  color: #e9ecef;
+}
+
+.patient-list-loading,
+.patient-list-error,
+.patient-list-empty {
+  padding: 2rem;
+  text-align: center;
+  color: #6c757d;
+}
+
+.patient-list-error {
+  color: #dc3545;
+}
+

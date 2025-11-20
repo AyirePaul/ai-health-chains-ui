@@ -1,0 +1,77 @@
+.appointments-list {
+  padding: 2rem;
+  border-top: 2px solid #dee2e6;
+  background-color: #f8f9fa;
+}
+
+.appointments-list h3 {
+  margin: 0 0 1.5rem 0;
+  color: #495057;
+  font-size: 1.2rem;
+}
+
+.appointments-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.appointment-card {
+  background-color: white;
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s;
+}
+
+.appointment-card:hover {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.appointment-header {
+  margin-bottom: 0.75rem;
+}
+
+.appointment-date {
+  color: #007bff;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.appointment-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.appointment-doctor,
+.appointment-reason {
+  font-size: 0.95rem;
+  color: #212529;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+}
+
+.appointment-doctor strong,
+.appointment-reason strong {
+  color: #495057;
+  margin-right: 0.5rem;
+}
+
+.appointments-loading,
+.appointments-error,
+.appointments-empty {
+  padding: 2rem;
+  text-align: center;
+}
+
+.appointments-empty {
+  color: #6c757d;
+  font-style: italic;
+}
+
+.appointments-error {
+  color: #dc3545;
+}
